@@ -1,0 +1,36 @@
+# Advent of Cyber
+
+My write-ups for TryHackMe's [Advent of Cyber](https://tryhackme.com), a 24-day security event that runs every December.
+
+Each write-up covers the room's objective, the tools I used and how I worked through it. I also note how the technique connects to real SOC work, based on my experience as a Cyber Security Analyst using Microsoft Sentinel, Defender for Endpoint and KQL.
+
+Answers and flags are left out on purpose. The point is the method, not the answer.
+
+## 2026
+
+| Day | Topic | Tools | Write-up |
+|-----|-------|-------|----------|
+| 01 | | | [Day 1](2026/day01/README.md) |
+| 02 | | | |
+| 03 | | | |
+| 04 | | | |
+| 05 | | | |
+| 06 | | | |
+| 07 | | | |
+| 08 | | | |
+| 09 | | | |
+| 10 | | | |
+| 11 | | | |
+| 12 | | | |
+| 13 | | | |
+| 14 | | | |
+| 15 | | | |
+| 16 | | | |
+| 17 | | | |
+| 18 | | | |
+| 19 | | | |
+| 20 | | | |
+| 21 | | | |
+| 22 | | | |
+| 23 | | | |
+| 24 | | | |
