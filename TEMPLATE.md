@@ -1,20 +1,20 @@
-# Day : [Room title]
+# Day X: [Room title]
 
-**Topic:**
-**Tools:**
+**Topic:** e.g. Digital forensics, evidence handling
+**Tools:** e.g. Video processor, workstation
 
-## Objective
+## The scenario
 
-## Walkthrough
+Two or three lines on the story: what happened, and what I had to find.
 
-1.
-2.
-3.
+## How I worked through it
 
-![Screenshot](images/step1.png)
+Write this as you'd explain it to someone, in the first person, step by step, with a screenshot where it helps. Include wrong turns. They show your thinking.
 
 ## In a real SOC
 
-How I would detect or respond to this at work, e.g. the Sentinel/KQL query, the Defender alert, or the control that would stop it.
+How this connects to actual security work.
 
-## What I learned
+## Takeaway
+
+One or two lines on the main thing I learned.

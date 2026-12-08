@@ -10,6 +10,7 @@ Answers and flags are left out on purpose. The point is the method, not the answ
 
 | Day | Topic | Tools | Write-up |
 |-----|-------|-------|----------|
+| 00 | Snow Trail (intro): forensics, IoT containment | Video processor, grep, image rebuilder | [Write-up](2026/day00/README.md) |
 | 01 | | | [Day 1](2026/day01/README.md) |
 | 02 | | | |
 | 03 | | | |

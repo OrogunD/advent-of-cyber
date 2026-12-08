@@ -1,7 +1,7 @@
 # Day 1: [Room title]
 
-**Topic:**
-**Tools:**
+Task 1: 
+
 
 ## Objective
 
@@ -15,6 +15,5 @@
 
 ## In a real SOC
 
-How I would detect or respond to this at work, e.g. the Sentinel/KQL query, the Defender alert, or the control that would stop it.
 
 ## What I learned
