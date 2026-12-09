@@ -13,7 +13,7 @@ Answers and flags are left out on purpose. The point is the method, not the answ
 | 00 | Snow Trail (intro): forensics, IoT containment | Video processor, grep, image rebuilder | [Write-up](2026/day00/README.md) |
 | 01 | Who's Home?: Windows accounts, Event IDs 4720 and 4624 | Local Users and Groups, Event Viewer | [Day 1](2026/day01/README.md) |
 | 02 | Password Security: attacker techniques, password managers, MFA | PassSec | [Day 2](2026/day02/README.md) |
-| 03 | | | |
+| 03 | Phishing: social engineering, red flags, inbox triage | Wareville Mail | [Day 3](2026/day03/README.md) |
 | 04 | | | |
 | 05 | | | |
 | 06 | | | |
